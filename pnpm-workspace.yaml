@@ -21,7 +21,7 @@ catalogs:
   # Front-end dependencies
   app:
     '@cloudflare/vite-plugin': 1.64.0
-    '@hookform/resolvers': 5.9.2
+    '@hookform/resolvers': 7.0.9
     '@tailwindcss/vite': 4.3.3
     '@tanstack/devtools-vite': 0.8.5
     '@tanstack/react-devtools': 0.10.13
